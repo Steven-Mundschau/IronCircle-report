@@ -1,0 +1,108 @@
+%% report.tex
+% Example document that uses labreport.cls
+\documentclass{IronCircleReport}
+
+\graphicspath{ {./images/} }
+
+% Metadata
+\input{metadata.tex}
+
+\begin{document}
+\maketitle
+
+\newcommand\bs\textbackslash
+
+{\fontsize{14pt}{16pt}\normalfont\bfseries\textcolor{IronCircleOrange}\reportauthor}
+{\fontsize{8pt}{10pt}\normalfont{\\[-4pt]Final Assessment Report Submission\\}}
+
+{\fontsize{36pt}{38pt}\normalfont{Case: }\reportcase}
+{\fontsize{14pt}{16pt}\normalfont\bfseries\color{gray}{\\\reportdate}}
+
+\section*{Executive Summary}
+% Provide a brief overview of the case, key findings, the approach taken,
+% and the outcome of the investigation.
+% This section should be 2 to 3 paragraphs.
+
+\input{summary.tex}
+
+\section*{Findings and Analysis}
+% Present the findings relevant to the investigation in a structured and
+% detailed manner. For each finding, explain its cybersecurity context and
+% its significance to the investigation.
+% Select up to five relevent findings from the list provided.
+%
+% File-related Findings
+%
+% Malicious File    | The path and name of a relevant file
+% Hash              | A SHA1 of a relevant file
+% File Attribute    | Any relevant attribute of a file, such as size, creation
+%                   | date, etc.
+%
+% Network-related Findings
+%
+% IP Address        | Any relevant IP address (excluding the investigated
+%                   | machine )
+% Port              | Any open port relevant to the investigation
+% URL/API           | Any URL or API that was relevant to the investigation
+% Packet Attributes | Attributes of network packets relevant to the
+%                   | investigation
+%
+% Endpoint-related Findings
+%
+% Host              | Names and types of hosts relevant to the investigation
+% Registry Key      | Relevant registry keys
+% User              | Usernames relevant to the investigation
+% Process           | A process that was relevant to the investigation
+%
+% Adversary-related Findings
+%
+% Attack            | An attack employed by an attacker
+% Technique         | A technique that was used by an attacker
+%
+%
+% \findingtable{Finding}{Finding Detail}{Description}
+% Detailed description and security perspective of finding.
+%
+% \findingtable{}{}{}
+
+\input{findings.tex}
+
+\clearpage
+
+\section*{Methodology}
+\subsection*{Tools and Technologies Used}
+
+\begin{itemize}[leftmargin=*]
+
+\input{tools.tex}
+
+\end{itemize}
+
+\subsection*{Investigation Process}
+% Detail the investigation process step by step. For each step, explain
+% what was done, why it was important, and how it contributed to the
+% overall investigation. Include screenshots where applicable.
+
+\begin{enumerate}[leftmargin=*]
+
+% \imageref{filename}{caption}{fig:reference}
+% \ref{fig:reference}
+%
+% \imageref{}{}{fig:}
+
+\input{process.tex}
+
+\end{enumerate}
+
+\section*{Recommendations}
+% Based on the findings, provide clear and actionable recommendations to
+% mitigate the identified risks, secure the systems, and prevent future
+% incidents.
+
+\begin{enumerate}[leftmargin=*]
+
+\input{recommendations.tex}
+
+\end{enumerate}
+
+\end{document}
