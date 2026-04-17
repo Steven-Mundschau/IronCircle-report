@@ -22,6 +22,7 @@
 \RequirePackage{xcolor}
 \RequirePackage{fontspec}
 \RequirePackage{colortbl}
+\RequirePackage{longtable}
 \RequirePackage[export]{adjustbox}
 
 % IronCircleOrange is the color used for the horizontal line in the
